@@ -2,7 +2,7 @@
 
 This repository is the [Grok Build Marketplace](https://cursor.com/marketplace) plugin that runs the published [`@starisai/mcp`](https://www.npmjs.com/package/@starisai/mcp) server on your machine. The agent connects over stdio, talks to the Staris API with your Personal Access Token (PAT), and writes assessment results under `.staris/` in the project folder you have open.
 
-You need an existing Staris customer account. Marketplace reviewers can request access at https://app.staris.ai/register or by emailing [support@staris.tech](mailto:support@staris.tech).
+You need an existing Staris customer account. You can request access at https://app.staris.ai/register or by emailing [support@staris.tech](mailto:support@staris.tech).
 
 Product information: [staris.ai](https://staris.ai) and [staris.tech/integrations](https://staris.tech/integrations).
 

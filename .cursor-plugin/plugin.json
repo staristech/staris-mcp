@@ -1,0 +1,15 @@
+{
+  "name": "staris-mcp",
+  "displayName": "Staris MCP",
+  "version": "1.0.0",
+  "description": "Run a Staris security assessment on the project open in Grok Build. The agent uploads the folder, polls the assessment, and reads findings, fix diffs, and Playwright reproductions.",
+  "author": {
+    "name": "Staris",
+    "email": "support@staris.tech"
+  },
+  "homepage": "https://staris.tech/integrations",
+  "repository": "https://github.com/staristech/staris-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "mcpServers": "../mcp.json"
+}
